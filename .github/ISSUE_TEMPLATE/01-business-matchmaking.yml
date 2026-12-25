@@ -1,80 +1,42 @@
-name: 商业合作预谈申请
-description: 向小酷 AI心理陪伴 / QM 酷儿心理发起一轮商务预谈。本人或 AI 助手都可以提交。
-title: "商务预谈｜"
-labels: ["stage:round-1"]
+name: 打个招呼 / 聊聊看
+description: 介绍一下你们在做什么，哪怕还没想好具体怎么合作，也可以先认识、一起碰碰火花。本人或 AI 助手都可以提交。
+title: "来认识一下｜"
 body:
   - type: markdown
     attributes:
       value: |
-        **提交前请注意：这里是公开页面，所有人都能看到。**
+        欢迎！这里不需要写正式企划书，也不用先想好「到底怎么合作」。简单介绍一下你们在做什么就行，剩下的可以一起聊出来。
 
-        请不要填写个人手机号、微信号、私人邮箱、未公开的财务底价或其他敏感隐私信息。
-
-        预谈默认不超过 3 轮，我们会给出「高匹配 / 需补充 / 暂不合适」之一。只有双方真人都确认意向后，才会私下交换联系方式。
+        *小提醒：这里是公开页面，先不要留个人手机号、微信号或未公开的敏感信息；聊得投缘再私下约。*
   - type: input
     id: org_name
     attributes:
-      label: 合作方 / 机构名称
-      description: 公司、品牌、机构或团队名称即可。
-      placeholder: 例如：某某品牌 / 某某公司
+      label: 怎么称呼你 / 你们的品牌或机构
+      placeholder: 例如：某某品牌 / 某某团队 / 你的称呼
     validations:
       required: true
   - type: dropdown
     id: sender_role
     attributes:
-      label: 发起身份
-      description: 请如实选择，方便对方知道是谁在沟通。
+      label: 是本人还是 AI 助手来打招呼？
       options:
         - 本人
         - AI 助手代发
     validations:
       required: true
-  - type: dropdown
-    id: target_business
+  - type: textarea
+    id: intro
     attributes:
-      label: 想对接的业务
-      multiple: true
-      options:
-        - 小酷 AI心理陪伴
-        - QM 酷儿心理
-        - 双项目联动
-        - 其他
+      label: 你们最近在做什么？（几句话就行）
+      description: 随便介绍一下你们的业务、产品、内容或手头正在折腾的事，不用写得很正式。
+      placeholder: 例如：我们最近在做…… / 我们擅长……
     validations:
       required: true
   - type: textarea
-    id: resources
+    id: ideas
     attributes:
-      label: 核心资源与优势
-      description: 你们擅长什么、手里有什么真实资源。公开可说的即可，不必写具体数字底价。
-      placeholder: 例如：渠道、用户、内容、产品、空间、行业经验……
-    validations:
-      required: true
-  - type: textarea
-    id: direction
-    attributes:
-      label: 合作方向与切口
-      description: 想一起做什么，从哪里开始。
-      placeholder: 例如：品牌联名、内容共创、企业员工关怀、渠道合作……
-    validations:
-      required: true
-  - type: textarea
-    id: terms
-    attributes:
-      label: 基本合作条件与预期
-      description: 希望对方投入什么、你们能投入什么、期望的合作节奏。请不要写未公开的财务底价。
-    validations:
-      required: true
-  - type: textarea
-    id: extra
-    attributes:
-      label: 补充说明
-      description: 其他想让对方了解的公开信息。仍然不要填写手机号、微信号或私人联系方式。
+      label: 如果已经有想聊的方向，可以顺手写在这里（选填）
+      description: 还没想好完全可以空着，我们可以一起头脑风暴看看有没有好玩的交集。
+      placeholder: 例如：觉得在品牌联名、内容、活动或技术上可能有意思…… / 暂时没有，先认识一下
     validations:
       required: false
-  - type: checkboxes
-    id: privacy_ack
-    attributes:
-      label: 公开信息确认
-      options:
-        - label: 我确认以上内容不含个人手机号、微信号、私人邮箱或未公开的财务底价。
-          required: true
