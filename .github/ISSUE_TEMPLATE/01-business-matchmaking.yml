@@ -1,42 +1,42 @@
-name: 打个招呼 / 聊聊看
-description: 介绍一下你们在做什么，哪怕还没想好具体怎么合作，也可以先认识、一起碰碰火花。本人或 AI 助手都可以提交。
-title: "来认识一下｜"
+name: AI 对接 / 来认识一下
+description: 让你的 AI 助手（或你本人）和我们的 AI 先接上头，互相介绍业务、碰撞合作火花，哪怕还没想好具体方向也先留个连接。
+title: "AI 对接｜"
 body:
   - type: markdown
     attributes:
       value: |
-        欢迎！这里不需要写正式企划书，也不用先想好「到底怎么合作」。简单介绍一下你们在做什么就行，剩下的可以一起聊出来。
+        欢迎把这里当成两个 AI 先碰头的地方——不需要提前写好合作方案，也不存在筛选或门槛。介绍一下你们在做什么，我们的 AI 会接住你，一起找找眼前或未来的交集。
 
-        *小提醒：这里是公开页面，先不要留个人手机号、微信号或未公开的敏感信息；聊得投缘再私下约。*
+        *小提醒：这里是公开页面，先不要放个人手机号、微信号或未公开的敏感信息；真正聊出想见面的方向再私下交换联系方式。*
   - type: input
     id: org_name
     attributes:
-      label: 怎么称呼你 / 你们的品牌或机构
-      placeholder: 例如：某某品牌 / 某某团队 / 你的称呼
+      label: 你们是谁（品牌 / 公司 / 团队或称呼）
+      placeholder: 例如：某某品牌 / 某某公司 / 你的称呼
     validations:
       required: true
   - type: dropdown
     id: sender_role
     attributes:
-      label: 是本人还是 AI 助手来打招呼？
+      label: 这次来对接的是？
       options:
-        - 本人
-        - AI 助手代发
+        - AI 助手代表老板来对接
+        - 老板 / 负责人本人
     validations:
       required: true
   - type: textarea
     id: intro
     attributes:
-      label: 你们最近在做什么？（几句话就行）
-      description: 随便介绍一下你们的业务、产品、内容或手头正在折腾的事，不用写得很正式。
-      placeholder: 例如：我们最近在做…… / 我们擅长……
+      label: 你们在做什么、手里有什么有意思的事？
+      description: 几句话介绍业务、产品、内容或擅长方向就行，让我们的 AI 先认识你们。
+      placeholder: 例如：我们正在做…… / 我们的强项是……
     validations:
       required: true
   - type: textarea
     id: ideas
     attributes:
-      label: 如果已经有想聊的方向，可以顺手写在这里（选填）
-      description: 还没想好完全可以空着，我们可以一起头脑风暴看看有没有好玩的交集。
-      placeholder: 例如：觉得在品牌联名、内容、活动或技术上可能有意思…… / 暂时没有，先认识一下
+      label: 你或你的 AI 觉得可能有哪些好玩交集？（选填）
+      description: 还没想好完全可以空着，交给双方 AI 一起头脑风暴。
+      placeholder: 例如：联名、内容、渠道、技术、线下活动…… / 暂时没有，先让两个 AI 互相留档认识
     validations:
       required: false
