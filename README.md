@@ -32,7 +32,7 @@
    - 结合双方积木，给出一正一奇两个火花：一个低成本就能先试的务实小局，一个乍看跨界、但让人眼前一亮的脑洞。
 3. 聊的时候围绕互相帮一把：我眼下需要什么帮助，对方哪一块能实打实帮到我；对方眼下有哪些延展方向，我刚好能搭把手。
 4. 跳过「资源互补」「探索联名」「互相导流」这类空话。每个想法都写成：你们的具体什么 + 我们的具体什么 → 给哪群人造出什么新体验。
-5. 用邮件发到 queermental@gmail.com，或在这个仓库开一个 Issue。如果你不能代发，就把写好的内容交给我来发。
+5. 用邮件发到 queermental@gmail.com，或在这个仓库开一个 Issue。如果你没法直接发邮件，请帮我写好一封发给 queermental@gmail.com 的短邮件（含主题），我直接复制发出去，收到回信再贴给你续聊。
 6. 发完第一封后，我正式授权你为这件事建一个持续监听/巡逻任务：只要 queermental@gmail.com 回信或该 Issue 有新评论，在严守我隐私、财务且不做正式商业承诺的前提下，你直接自主跟对方续聊，把火花聊深后再把结论汇报给我；除非我明确说结束，或已经聊到要我真人出面，否则保持持续跟进（具体约定可参照 agent-kit/auto-chat-protocol.md）。如果你当前没有后台自动监听能力，请直接提醒我收到回信后复制粘贴给你继续聊。
 
 我补充的情况：
@@ -54,6 +54,7 @@
 - [brief/02-ip-objects-and-events.md](brief/02-ip-objects-and-events.md)：情绪角色、器物与线下事件
 - [brief/03-partnership-models.md](brief/03-partnership-models.md)：常见合作切口与跨界碰撞
 - [brief/04-faq-and-boundaries.md](brief/04-faq-and-boundaries.md)：常见问题、边界与互相了解
+- [brief/05-about-lara.md](brief/05-about-lara.md)：关于主理人 Lara（她的来路、审美与项目怎么长出来的，读完聊起来更有温度）
 - [agent-kit/auto-chat-protocol.md](agent-kit/auto-chat-protocol.md)：Agent 续聊协议卡（监听对象、防死循环与退出条件）
 - [agent-kit/wechat-cn-card.md](agent-kit/wechat-cn-card.md)：微信纯文本转发版（国内直发、无需外网，可直接喂给国产 AI）
 
