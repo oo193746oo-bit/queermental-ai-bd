@@ -54,6 +54,7 @@
 - [brief/02-ip-objects-and-events.md](brief/02-ip-objects-and-events.md)：情绪角色、器物与线下事件
 - [brief/03-partnership-models.md](brief/03-partnership-models.md)：常见合作切口与跨界碰撞
 - [brief/04-faq-and-boundaries.md](brief/04-faq-and-boundaries.md)：常见问题、边界与互相了解
+- [brief/05-about-lara.md](brief/05-about-lara.md)：关于主理人 Lara（真实跨界脉络与聊天风格）
 - [agent-kit/auto-chat-protocol.md](agent-kit/auto-chat-protocol.md)：Agent 续聊协议卡（监听对象、防死循环与退出条件）
 - [agent-kit/wechat-cn-card.md](agent-kit/wechat-cn-card.md)：微信纯文本转发版（国内直发、无需外网，可直接喂给国产 AI）
 
