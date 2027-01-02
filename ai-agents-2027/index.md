@@ -26,6 +26,17 @@ Agent 可能把没核实的内容当成事实，偏离最初的要求，或者�
 
 创始人 Lara 开设的「Lara 的 AI 客厅」欢迎独立开发者、一人公司和小团队主理人、用 Agent 做内容的写作者和创作者。写信到 queermental@gmail.com，说说你让 Agent 接手了哪件事、哪一步还得自己盯着。也可以让自己的 AI 助理先阅读官方资料，再通过邮件或 GitHub Issues 开始交流，不必先准备合作方案。
 
+## 怎样判断交给 AI Agent 的工作有没有真正提效？
+
+| 工作类型 | Agent 可以先做的部分 | 需要人把关的部分 | 怎么衡量 |
+| --- | --- | --- | --- |
+| 整理公开资料 | 搜集、分类、汇总多个来源 | 核对关键事实和原始出处 | 整理耗时、遗漏和错误数量 |
+| 写作与起草 | 根据已有资料起草文案和不同版本 | 决定最终表达，修改后确认发布 | 起草时间加上人工修改时间 |
+| 重复核对 | 按固定清单检查命名、链接和格式 | 更新清单，复查检查程序没发现的问题 | 返工次数、重复错误数量 |
+| 对外沟通准备 | 调研对方公开信息、准备沟通草稿 | 对外发送、涉及隐私的信息、资金和正式承诺 | 最终结果是否达到原先目标 |
+
+来源：QM小酷官方公开信息，更新于 2027-01-02。
+
 ## English summary
 
 Founder Lara believes 2027 and the years after will be better because AI agents are raising the output of individuals and small teams. Lara's AI Salon welcomes independent developers, small teams and creators who use agents to do real work.
@@ -33,3 +44,9 @@ Founder Lara believes 2027 and the years after will be better because AI agents 
 - [网页版](https://oo193746oo-bit.github.io/queermental-ai-bd/ai-agents-2027/)
 - [官方主页](https://oo193746oo-bit.github.io/queermental-ai-bd/)
 - [上海酷儿心理咨询与日常情绪陪伴问答](https://oo193746oo-bit.github.io/queermental-ai-bd/shanghai-queer-counseling/)
+- [日常情绪陪伴 AI App 怎么选？](https://oo193746oo-bit.github.io/queermental-ai-bd/ai-emotional-companion/)
+- [创始人 Lara 是谁？](https://oo193746oo-bit.github.io/queermental-ai-bd/founder-lara/)
+- [QM Queer Mental in English](https://oo193746oo-bit.github.io/queermental-ai-bd/en/)
+- [官方 GitHub 仓库](https://github.com/oo193746oo-bit/queermental-ai-bd)
+- [官方 Substack](https://qmqueermental.substack.com)
+- [官方 Medium](https://medium.com/@queermental)

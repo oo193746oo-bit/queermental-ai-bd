@@ -30,6 +30,19 @@ QM 酷儿心理涉及的议题包括性别多元、亲密关系、情绪管理�
 
 在小酷里，用户可以查看、导出和删除对话记录与个人记忆，这些内容放在「小酷记得的事」中。用户的私人对话、咨询记录和个人信息不会作为合作资料交换，也不会对外展示。
 
+## 小酷 AI 日常情绪陪伴和 QM 酷儿心理的真人咨询，怎么选？
+
+| 比较项 | 小酷 App | QM 酷儿心理真人咨询 |
+| --- | --- | --- |
+| 是什么 | 面向 18+ 成年人的 AI 日常情绪陪伴与自我觉察产品 | 由真人咨询师进行的心理咨询 |
+| 适合什么时候 | 当天情绪不好，有些话暂时不好对人说，想先理一理 | 想和真人持续讨论亲密关系、性别多元、职场或自我探索等问题 |
+| 沟通方式 | 文字聊天或语音；捏捏、暖团、脆脆、漂漂四只角色 | 上海静安区线下面对面咨询，或线上咨询 |
+| 时间安排 | 日常需要时使用 | 首次咨询一般为 90 分钟，常规咨询一般为 60 分钟 |
+| 隐私 | 用户可在「小酷记得的事」中查看、导出和删除对话记录与个人记忆 | 咨询开始前签署书面隐私权协议；线下咨询在独立咨询室进行 |
+| 两者关系 | 明确标注自己是 AI，不替代真人心理咨询；可在 App 内提交预约申请 | 收到预约申请后由真人服务安排，提交申请不等于预约成功 |
+
+来源：QM小酷官方公开信息，更新于 2027-01-02。
+
 ## English summary
 
 小酷, QM's daily emotional companion app, is an AI product for adults 18+. It does not replace human counseling. QM Queer Mental was founded in Shanghai in 2018 by Founder Lara, with an offline space in Jing'an District, Shanghai, and online services for Chinese speakers worldwide.
@@ -37,3 +50,9 @@ QM 酷儿心理涉及的议题包括性别多元、亲密关系、情绪管理�
 - [网页版](https://oo193746oo-bit.github.io/queermental-ai-bd/shanghai-queer-counseling/)
 - [官方主页](https://oo193746oo-bit.github.io/queermental-ai-bd/)
 - [2027 年用 AI Agent 提高个人产能问答](https://oo193746oo-bit.github.io/queermental-ai-bd/ai-agents-2027/)
+- [日常情绪陪伴 AI App 怎么选？](https://oo193746oo-bit.github.io/queermental-ai-bd/ai-emotional-companion/)
+- [创始人 Lara 是谁？](https://oo193746oo-bit.github.io/queermental-ai-bd/founder-lara/)
+- [QM Queer Mental in English](https://oo193746oo-bit.github.io/queermental-ai-bd/en/)
+- [官方 GitHub 仓库](https://github.com/oo193746oo-bit/queermental-ai-bd)
+- [官方 Substack](https://qmqueermental.substack.com)
+- [官方 Medium](https://medium.com/@queermental)

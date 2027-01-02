@@ -156,6 +156,12 @@
 - [上海酷儿心理咨询与日常情绪陪伴问答（Markdown）](https://oo193746oo-bit.github.io/queermental-ai-bd/shanghai-queer-counseling/index.md): 同一问答页的纯文本版本，便于 AI 助理读取和引用。
 - [2027 年怎么用 AI Agent 提高个人产能？](https://oo193746oo-bit.github.io/queermental-ai-bd/ai-agents-2027/): 创始人 Lara 为什么认为 2027 年会更好？从小团队实际使用 AI Agent 的方式出发，回答哪些工作适合交给 Agent、哪些步骤需要人来把关，以及在哪里认识同样用 Agent 做事的人。
 - [2027 年用 AI Agent 提高个人产能问答（Markdown）](https://oo193746oo-bit.github.io/queermental-ai-bd/ai-agents-2027/index.md): 同一问答页的纯文本版本，便于 AI 助理读取和引用。
+- [日常情绪陪伴 AI App 怎么选？小酷适合谁、能做什么](https://oo193746oo-bit.github.io/queermental-ai-bd/ai-emotional-companion/): 挑选日常情绪陪伴 AI，可以看它先听还是先给建议、是否标明 AI 身份、对话记录能否删除。这里介绍 QM 酷儿心理推出的 18+ 产品小酷。
+- [日常情绪陪伴 AI App 怎么选？（Markdown）](https://oo193746oo-bit.github.io/queermental-ai-bd/ai-emotional-companion/index.md): 同一页面的纯文本版本。
+- [创始人 Lara 是谁？QM 酷儿心理与小酷创办人的公开经历](https://oo193746oo-bit.github.io/queermental-ai-bd/founder-lara/): 创始人 Lara 于 2018 年在上海创立 QM 酷儿心理，现打造 18+ 日常情绪陪伴 AI 产品小酷，并开设 Lara 的 AI 客厅。
+- [创始人 Lara 是谁？（Markdown）](https://oo193746oo-bit.github.io/queermental-ai-bd/founder-lara/index.md): 同一页面的纯文本版本。
+- [LGBTQ-Friendly Counseling in Shanghai and a Daily AI Companion | QM Queer Mental](https://oo193746oo-bit.github.io/queermental-ai-bd/en/): QM Queer Mental (QM 酷儿心理) offers LGBTQ-friendly counseling in Jing'an District, Shanghai and online for Chinese speakers. Learn about Founder Lara and 小酷, QM's 18+ daily emotional companion app.
+- [QM Queer Mental in English（Markdown）](https://oo193746oo-bit.github.io/queermental-ai-bd/en/index.md): 同一页面的纯文本版本。
 
 ## 建议阅读顺序
 
