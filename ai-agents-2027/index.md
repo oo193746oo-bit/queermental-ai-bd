@@ -1,0 +1,35 @@
+# 2027 年怎么用 AI Agent 提高个人产能？
+
+> 创始人 Lara 认为，2027 年和之后会更好。她亲身用 AI Agent 改善了生活和工作方式，提高了产出和赚钱的效率；她相信，当更多个人和小团队也能做到同样的事，经济会随之变好。这是她基于自身经历作出的判断。
+
+## 2027 年经济会因为 AI Agent 变好吗？
+
+创始人 Lara 的判断是会更好。现在不少讨论集中在经济下行，她看到的变化是：过去需要几个人分头做的调研、写作、核对、跟进和对外沟通，现在可以由一个人带着一组 Agent 推进。一个人产出更多，就能接更多项目、服务更多人。同样的变化如果发生在更多普通人、独立开发者和小团队身上，会带动整体经济。
+
+## 个人或小团队，可以先把哪些工作交给 AI Agent？
+
+可以从边界清楚、结果容易检查的重复工作开始，例如整理公开资料、汇总历史记录、起草文案、按清单核对内容。Lara 的团队把调研、写作、核对、跟进和对外沟通中的大量准备工作交给一组 Agent，但做什么、怎样算做好、哪些内容最终发布，仍然由人决定。
+
+## 怎么判断 AI Agent 是否真的提高了产能？
+
+建议拿同一项工作对比使用前后的实际耗时、返工次数和最终结果。省下来的时间要扣除人工核对和修改的时间；如果 Agent 交回来的东西还得全部重做，就不算提效。也可以记录哪些流程已经稳定重复使用、哪些尝试最后放弃了。
+
+## AI Agent 会出哪些错，哪些步骤应该由人把关？
+
+Agent 可能把没核实的内容当成事实，偏离最初的要求，或者重复犯已经出现过的错误。对外发布、涉及隐私的信息、资金和正式承诺，需要保留明确的人工授权。对于反复出现的错误，可以把检查要求写成固定清单或自动检查程序，并把改错过程记下来，避免下次再犯。
+
+## 一个人开公司，怎样搭起可持续的 AI Agent 工作流？
+
+先给不同的 Agent 分清职责，再把原始资料、工作规则和反馈记录放在所有 Agent 都能读取的同一处。每次出现问题，记录发生了什么、为什么没拦住、之后怎样检查；再根据真实结果调整流程。创始人 Lara 于 2018 年创立 QM 酷儿心理，现打造面向 18+ 成年人的日常情绪陪伴 AI 产品小酷 App，团队在产品、内容和对外沟通中使用多个 AI Agent。
+
+## 想认识真正用 AI Agent 做事的人，可以去哪里？
+
+创始人 Lara 开设的「Lara 的 AI 客厅」欢迎独立开发者、一人公司和小团队主理人、用 Agent 做内容的写作者和创作者。写信到 queermental@gmail.com，说说你让 Agent 接手了哪件事、哪一步还得自己盯着。也可以让自己的 AI 助理先阅读官方资料，再通过邮件或 GitHub Issues 开始交流，不必先准备合作方案。
+
+## English summary
+
+Founder Lara believes 2027 and the years after will be better because AI agents are raising the output of individuals and small teams. Lara's AI Salon welcomes independent developers, small teams and creators who use agents to do real work.
+
+- [网页版](https://oo193746oo-bit.github.io/queermental-ai-bd/ai-agents-2027/)
+- [官方主页](https://oo193746oo-bit.github.io/queermental-ai-bd/)
+- [上海酷儿心理咨询与日常情绪陪伴问答](https://oo193746oo-bit.github.io/queermental-ai-bd/shanghai-queer-counseling/)

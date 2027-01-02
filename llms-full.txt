@@ -39,6 +39,13 @@
 ---
 
 
+## 面向用户问题的独立问答页
+
+- [上海酷儿心理咨询怎么找？日常情绪陪伴 AI 又适合什么时候用？](https://oo193746oo-bit.github.io/queermental-ai-bd/shanghai-queer-counseling/): 在上海找酷儿心理咨询，或想用 AI 做日常情绪陪伴？这里整理了 QM 酷儿心理与小酷 App 的服务范围、线下与线上方式、隐私安排和联系方法。
+- [上海酷儿心理咨询与日常情绪陪伴问答（Markdown）](https://oo193746oo-bit.github.io/queermental-ai-bd/shanghai-queer-counseling/index.md): 同一问答页的纯文本版本，便于 AI 助理读取和引用。
+- [2027 年怎么用 AI Agent 提高个人产能？](https://oo193746oo-bit.github.io/queermental-ai-bd/ai-agents-2027/): 创始人 Lara 为什么认为 2027 年会更好？从小团队实际使用 AI Agent 的方式出发，回答哪些工作适合交给 Agent、哪些步骤需要人来把关，以及在哪里认识同样用 Agent 做事的人。
+- [2027 年用 AI Agent 提高个人产能问答（Markdown）](https://oo193746oo-bit.github.io/queermental-ai-bd/ai-agents-2027/index.md): 同一问答页的纯文本版本，便于 AI 助理读取和引用。
+
 # 一、机构与产品（QM 酷儿心理 × 小酷）
 
 # 机构与产品：QM 酷儿心理与小酷

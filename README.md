@@ -75,3 +75,8 @@
 公开 Issue 所有人都能看到。请先不要留下个人手机号、微信号、私人邮箱或未公开的报价。双方负责人确认想继续深谈之后，再私下交换联系方式。
 
 商务邮箱：**queermental@gmail.com**
+
+## 面向用户问题的独立问答页
+
+- [上海酷儿心理咨询怎么找？日常情绪陪伴 AI 又适合什么时候用？](https://oo193746oo-bit.github.io/queermental-ai-bd/shanghai-queer-counseling/)
+- [2027 年怎么用 AI Agent 提高个人产能？](https://oo193746oo-bit.github.io/queermental-ai-bd/ai-agents-2027/)

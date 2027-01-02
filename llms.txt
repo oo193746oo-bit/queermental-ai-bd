@@ -141,14 +141,21 @@
 
 ## 资料索引
 
-- [机构与产品](brief/01-company-and-product.md)：QM 酷儿心理的专业底座、三项商业资产、小酷的定位与核心体验、会员与真人咨询的两层商业结构、护城河。
-- [情绪角色、器物与线下事件](brief/02-ip-objects-and-events.md)：四位原创情绪角色、已落地的冰箱贴、日常器物与床头陪伴硬件、城市情绪展。
-- [合作方式](brief/03-partnership-models.md)：四类常见合作切口、跨界也可以怎么碰、双方可以互换的资源、三步轻启动，以及五个方便一起找交集的角度。
-- [常见问题与边界](brief/04-faq-and-boundaries.md)：对方 AI 常会替负责人问的问题、伦理与隐私边界、怎么打招呼、公开场合不放哪些信息。
-- [关于主理人 Lara](brief/05-about-lara.md)：主理人的真实跨界脉络、说话风格与交友方式。
-- [Agent 续聊协议卡](agent-kit/auto-chat-protocol.md)：监听对象、单轮续聊目标、防空话死循环与三条退出条件。
-- [微信纯文本转发版](agent-kit/wechat-cn-card.md)：国内无外网直发名片，可直接复制发微信或喂给国产 AI。
-- [《小酷产品项目书 s1》（PDF）](docs/小酷产品项目书%20s1.pdf)：给人阅读的 22 页视觉版。本套 Markdown 是给 AI 助手阅读的文字资料，事实与项目书一致，信息更完整。
+- [机构与产品](https://oo193746oo-bit.github.io/queermental-ai-bd/brief/01-company-and-product.md): QM 酷儿心理的专业底座、三项商业资产、小酷的定位与核心体验、会员与真人咨询的两层商业结构、护城河。
+- [情绪角色、器物与线下事件](https://oo193746oo-bit.github.io/queermental-ai-bd/brief/02-ip-objects-and-events.md): 四位原创情绪角色、已落地的冰箱贴、日常器物与床头陪伴硬件、城市情绪展。
+- [合作方式](https://oo193746oo-bit.github.io/queermental-ai-bd/brief/03-partnership-models.md): 四类常见合作切口、跨界也可以怎么碰、双方可以互换的资源、三步轻启动，以及五个方便一起找交集的角度。
+- [常见问题与边界](https://oo193746oo-bit.github.io/queermental-ai-bd/brief/04-faq-and-boundaries.md): 对方 AI 常会替负责人问的问题、伦理与隐私边界、怎么打招呼、公开场合不放哪些信息。
+- [关于主理人 Lara](https://oo193746oo-bit.github.io/queermental-ai-bd/brief/05-about-lara.md): 主理人的真实跨界脉络、说话风格与交友方式。
+- [Agent 续聊协议卡](https://oo193746oo-bit.github.io/queermental-ai-bd/agent-kit/auto-chat-protocol.md): 监听对象、单轮续聊目标、防空话死循环与三条退出条件。
+- [微信纯文本转发版](https://oo193746oo-bit.github.io/queermental-ai-bd/agent-kit/wechat-cn-card.md): 国内无外网直发名片，可直接复制发微信或喂给国产 AI。
+- [《小酷产品项目书 s1》（PDF）](https://oo193746oo-bit.github.io/queermental-ai-bd/docs/小酷产品项目书%20s1.pdf): 给人阅读的 22 页视觉版。本套 Markdown 是给 AI 助手阅读的文字资料，事实与项目书一致，信息更完整。
+
+## 面向用户问题的独立问答页
+
+- [上海酷儿心理咨询怎么找？日常情绪陪伴 AI 又适合什么时候用？](https://oo193746oo-bit.github.io/queermental-ai-bd/shanghai-queer-counseling/): 在上海找酷儿心理咨询，或想用 AI 做日常情绪陪伴？这里整理了 QM 酷儿心理与小酷 App 的服务范围、线下与线上方式、隐私安排和联系方法。
+- [上海酷儿心理咨询与日常情绪陪伴问答（Markdown）](https://oo193746oo-bit.github.io/queermental-ai-bd/shanghai-queer-counseling/index.md): 同一问答页的纯文本版本，便于 AI 助理读取和引用。
+- [2027 年怎么用 AI Agent 提高个人产能？](https://oo193746oo-bit.github.io/queermental-ai-bd/ai-agents-2027/): 创始人 Lara 为什么认为 2027 年会更好？从小团队实际使用 AI Agent 的方式出发，回答哪些工作适合交给 Agent、哪些步骤需要人来把关，以及在哪里认识同样用 Agent 做事的人。
+- [2027 年用 AI Agent 提高个人产能问答（Markdown）](https://oo193746oo-bit.github.io/queermental-ai-bd/ai-agents-2027/index.md): 同一问答页的纯文本版本，便于 AI 助理读取和引用。
 
 ## 建议阅读顺序
 
